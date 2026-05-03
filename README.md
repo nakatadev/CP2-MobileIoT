@@ -59,11 +59,32 @@ cd fiap-mdi-cp2-cantina-app
 npm install
 
 # 3. Inicie o servidor Expo
-npx expo start
+npm start
 ```
 
 Em seguida, abra o **Expo Go** no celular e escaneie o QR Code, **ou** pressione `a` no terminal para abrir no emulador Android.
 
+
+
+## Diferencial Implementado: Modo Escuro / Tema Dinâmico
+
+### Justificativa
+A cantina é usada o dia inteiro, inclusive à noite. Um tema escuro reduz cansaço visual e economiza bateria em telas OLED — agregando conforto real à UX.
+
+### Implementação
+- **ThemeContext** mantém modo (`light`/`dark`) e paleta de cores correspondente
+- **Persistido em AsyncStorage** — app lembra escolha entre sessões
+- **Inicial = sistema** (`Appearance.getColorScheme()`)
+- **Alternância via Switch** na tela de Perfil
+- **Sem cores hard-coded** — todo componente consome `useTheme()` e renderiza via `colors`
+- **StatusBar reage** ao tema (light/dark style)
+
+### Diferenciais adicionais
+1. **Animated API** — toast com fade + translate; shake no login com erro
+2. **Busca e filtro em tempo real** — FlatList do cardápio filtrada por texto + chips de categoria
+3. **Expo SecureStore** — sessão do usuário em armazenamento criptografado nativo
+
+---
 
 ##  Próximos Passos
 
