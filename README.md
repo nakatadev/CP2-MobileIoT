@@ -4,7 +4,7 @@
 | Nome completo | RM |
 | --- | --- |
 | Rodrigo Hydeik Mendes Nakata | 556417 |
-| Gabriel Henrique padula |  RM554907|
+| Gabriel Henrique padula | 554907|
 | Arthur Ferreira |  |
 
 
