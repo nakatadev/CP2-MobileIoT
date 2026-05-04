@@ -5,7 +5,7 @@
 | --- | --- |
 | Rodrigo Hydeik Mendes Nakata | 556417 |
 | Gabriel Henrique padula | 554907|
-| Arthur Ferreira |  |
+| Arthur Ferreira | 555506 |
 
 
 # FIAP Cantina
